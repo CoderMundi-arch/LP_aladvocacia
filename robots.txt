@@ -1,0 +1,3 @@
+# Ambiente de demonstracao: sem indexacao ate a aprovacao final
+User-agent: *
+Disallow: /
