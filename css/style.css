@@ -1,4 +1,4 @@
-/* AL Advocacia
+/* Alves & Leal Advocacia
    Base estática e legível primeiro. Tudo que depende de movimento fica sob .anim */
 
 @font-face{font-family:"Italiana";src:url("../assets/fonts/italiana.woff2") format("woff2");font-weight:400;font-display:swap}
@@ -78,9 +78,9 @@ section{position:relative}
 .topo.some{transform:translateY(calc(-100% - 22px))}
 .topo:focus-within{transform:none}
 .marca{display:flex;align-items:center;gap:14px;text-decoration:none;min-height:48px}
-.marca__mono{width:46px;height:46px;fill:url(#ouro);overflow:visible}
-.marca__nome{font-family:var(--display);font-size:1.5rem;line-height:1;letter-spacing:.01em;white-space:nowrap}
-.marca__nome small{display:block;margin-top:6px;font:500 .75rem/1 var(--texto);letter-spacing:.01em;color:var(--creme-2)}
+.marca__mono{flex:none;width:63px;height:46px;fill:url(#ouro);overflow:visible}
+.marca__nome{font-family:var(--display);font-size:1.375rem;line-height:1;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.marca__nome small{display:block;margin-top:.65em;font:500 .6875rem/1 var(--texto);letter-spacing:.34em}
 .marca img{height:46px;width:auto}
 .nav{display:flex;align-items:center;gap:clamp(18px,2.3vw,36px)}
 .nav a{font-size:.9688rem;font-weight:500;text-decoration:none;padding:12px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 1px no-repeat;transition:background-size 360ms var(--sai)}
@@ -246,7 +246,7 @@ section{position:relative}
 
 /* ---------- rodapé ---------- */
 .rodape{background:var(--preto);color:var(--creme);padding:clamp(56px,7vw,110px) var(--lado) 34px}
-.rodape__nome{font-family:var(--display);font-size:16.4vw;line-height:.95;letter-spacing:-.02em;white-space:nowrap;color:var(--ouro)}
+.rodape__nome{font-family:var(--display);font-size:17.6vw;line-height:.95;letter-spacing:-.02em;white-space:nowrap;color:var(--ouro)}
 .rodape__grade{display:grid;grid-template-columns:3fr 4fr 5fr;gap:40px;margin-top:clamp(44px,5vw,80px)}
 .rodape__inst span,.rodape__etica{color:var(--creme-2)}
 .rodape nav{display:grid;grid-template-columns:1fr 1fr;align-content:start}
@@ -304,9 +304,9 @@ section{position:relative}
 @media (max-width:899px){
   body{font-size:1.0625rem}
   .topo{inset:12px 12px auto;height:66px;padding:0 16px 0 14px}
-  .marca__mono{width:40px;height:40px}
+  .marca__mono{width:52px;height:38px}
   .marca{gap:10px}
-  .marca__nome{font-size:1.3125rem}
+  .marca__nome{font-size:1.1875rem}
   .abre-menu{display:inline-flex;align-items:center;gap:12px;min-height:48px;min-width:48px;background:none;border:0;color:inherit;font:500 1rem var(--texto);cursor:pointer;padding:0;z-index:2}
   .abre-menu i{position:relative;width:26px;height:10px}
   .abre-menu i::before,.abre-menu i::after{content:"";position:absolute;left:0;right:0;height:1.5px;background:currentColor;transition:transform 320ms var(--sai)}
@@ -434,8 +434,8 @@ section{position:relative}
 @media (min-width:900px) and (max-width:1010px){
   .topo{inset:16px 24px auto;gap:16px;padding:0 16px 0 18px}
   .marca{gap:10px}
-  .marca__mono{width:38px;height:38px}
-  .marca__nome{font-size:1.25rem}
+  .marca__mono{width:51px;height:37px}
+  .marca__nome{font-size:1.125rem}
   .nav{gap:15px}
   .nav a{font-size:.9063rem}
   .nav .nav__cta{padding:9px 14px}
@@ -459,3 +459,4 @@ section{position:relative}
   .escritorio__foto-b{grid-column:2}
 }
 @media (min-width:900px) and (max-width:1199px){.escritorio__nota{font-size:1rem}}
+@media (max-width:359px){.marca{gap:8px}.marca__mono{width:41px;height:30px}.marca__nome{font-size:1rem}}

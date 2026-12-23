@@ -1,5 +1,5 @@
 /* =====================================================================
-   AL ADVOCACIA: DADOS DO ESCRITÓRIO
+   ALVES & LEAL ADVOCACIA: DADOS DO ESCRITÓRIO
    Edite só este arquivo para atualizar contatos em todo o site.
    Campo vazio ('') = o site mostra "A confirmar" e não abre link algum.
    ===================================================================== */
@@ -13,7 +13,7 @@ window.AL_CONFIG = {
 
   // WhatsApp só com números: país + DDD + número. Ex.: '55DDDNUMERO'
   whatsapp: '',
-  mensagem: 'Olá! Vim pelo site da AL Advocacia e gostaria de falar sobre um imóvel.',
+  mensagem: 'Olá! Vim pelo site da Alves & Leal Advocacia e gostaria de falar sobre um imóvel.',
 
   telefone: '',   // como deve aparecer na tela
   email: '',

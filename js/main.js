@@ -1,4 +1,4 @@
-/* AL Advocacia: interações e movimento. Sem build. */
+/* Alves & Leal Advocacia: interações e movimento. Sem build. */
 (function () {
   'use strict';
   var html = document.documentElement, body = document.body;
@@ -38,7 +38,7 @@
 
   /* Dados estruturados: só entram campos preenchidos e com a demonstração encerrada */
   if (cfg.demo === false) {
-    var ld = { '@context': 'https://schema.org', '@type': 'LegalService', name: 'AL Advocacia', knowsAbout: 'Direito imobiliário' };
+    var ld = { '@context': 'https://schema.org', '@type': 'LegalService', name: 'Alves & Leal Advocacia', knowsAbout: 'Direito imobiliário' };
     if (cfg.site) { ld.url = cfg.site; ld.image = cfg.site.replace(/\/$/, '') + '/assets/images/og-image.jpg'; }
     if (cfg.whatsapp) ld.telephone = '+' + cfg.whatsapp;
     if (cfg.email) ld.email = cfg.email;
